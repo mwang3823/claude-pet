@@ -1,0 +1,14 @@
+CLAUDE PET cho macOS (chạy cả Mac Intel lẫn Apple Silicon)
+
+CÀI MỚI
+  Nhấp đúp ClaudePet-Mac.dmg → kéo Claude Pet vào Applications → mở từ Applications.
+  (Hoặc chạy thẳng "Claude Pet.app", không cần cài.)
+
+CẬP NHẬT (máy đã cài bản cũ)
+  Chuột phải Update-Mac.command → Open → Open.
+  Script tự tắt app cũ, thay bằng bản mới trong Applications và mở lại.
+  Cài đặt pet và hook Claude Code được giữ nguyên.
+
+LẦN ĐẦU BỊ CHẶN
+  System Settings → Privacy & Security → Open Anyway
+  hoặc Terminal: xattr -dr com.apple.quarantine "/Applications/Claude Pet.app"

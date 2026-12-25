@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="vi">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Claude Pet</title>
+    <link rel="stylesheet" href="/src/settings/settings.css" />
+  </head>
+  <body>
+    <div class="app">
+      <header class="top">
+        <canvas id="logo" width="56" height="56" aria-hidden="true"></canvas>
+        <div class="title">
+          <h1>Claude Pet</h1>
+          <p>Chọn bạn đồng hành chạy khắp màn hình của bạn</p>
+        </div>
+        <span id="count" class="pill">0 / 12 pet</span>
+      </header>
+
+      <div class="body">
+        <section class="gallery" aria-label="Danh sách pet">
+          <nav id="groups" class="chips" aria-label="Lọc theo nhóm"></nav>
+          <div id="grid" class="grid"></div>
+        </section>
+
+        <aside class="panel">
+          <h2>Hiển thị</h2>
+          <label class="field">
+            <span>Kích thước <output id="scaleOut"></output></span>
+            <input id="scale" type="range" min="2" max="5" step="1" />
+          </label>
+          <label class="field">
+            <span>Tốc độ <output id="speedOut"></output></span>
+            <input id="speed" type="range" min="0.5" max="2" step="0.1" />
+          </label>
+          <label class="field">
+            <span>Khung hình</span>
+            <select id="fps">
+              <option value="30">30 fps · tiết kiệm pin</option>
+              <option value="60">60 fps · mượt</option>
+              <option value="90">90 fps</option>
+              <option value="120">120 fps · màn hình tần số cao</option>
+            </select>
+          </label>
+          <label class="toggle">
+            <input id="explore" type="checkbox" />
+            <span class="track"></span>
+            <span>Leo trèo &amp; phiêu lưu <small>Nhảy, leo lên cửa sổ, cạnh màn hình và đi sang màn hình khác</small></span>
+          </label>
+          <label class="toggle">
+            <input id="chatter" type="checkbox" />
+            <span class="track"></span>
+            <span>Pet trò chuyện <small>Nói chuyện, đập tay, đuổi bắt, an ủi nhau</small></span>
+          </label>
+          <label class="toggle">
+            <input id="quiet" type="checkbox" />
+            <span class="track"></span>
+            <span>Chế độ yên tĩnh <small>Ít chạy nhảy, hay ngồi và ngủ hơn</small></span>
+          </label>
+          <label class="field">
+            <span>Nhắc nghỉ ngơi</span>
+            <select id="break">
+              <option value="0">Tắt</option>
+              <option value="25">Mỗi 25 phút (Pomodoro)</option>
+              <option value="45">Mỗi 45 phút</option>
+              <option value="60">Mỗi 60 phút</option>
+            </select>
+          </label>
+
+          <h2>Claude Code</h2>
+          <label class="toggle">
+            <input id="claude" type="checkbox" />
+            <span class="track"></span>
+            <span>Phản ứng theo Claude Code <small>Mừng khi xong việc, gọi bạn khi Claude chờ</small></span>
+          </label>
+          <div class="hook">
+            <span id="hookState" class="dot">Đang kiểm tra hook…</span>
+            <div class="row">
+              <button id="hookInstall" class="btn small">Cài hook</button>
+              <button id="hookRemove" class="btn small ghost">Gỡ hook</button>
+              <button id="hookTest" class="btn small ghost">Thử</button>
+            </div>
+          </div>
+        </aside>
+      </div>
+
+      <footer class="bottom">
+        <button id="hide" class="btn ghost">Ẩn tất cả pet</button>
+        <div class="spacer"></div>
+        <span id="toast" class="toast" role="status" aria-live="polite"></span>
+        <button id="apply" class="btn primary" disabled>Áp dụng</button>
+      </footer>
+    </div>
+    <script type="module" src="/src/settings/main.ts"></script>
+  </body>
+</html>

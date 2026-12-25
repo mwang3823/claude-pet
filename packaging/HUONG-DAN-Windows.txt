@@ -1,0 +1,14 @@
+﻿CLAUDE PET cho Windows 10/11
+
+CÀI MỚI
+  Nhấp đúp ClaudePet-Setup.exe → Install.
+  (Hoặc chạy thẳng ClaudePet-portable.exe, không cần cài.)
+
+CẬP NHẬT (máy đã cài bản cũ)
+  Nhấp đúp Update-Windows.bat.
+  Script tự tắt app cũ, cài đè bản mới và mở lại.
+  Cài đặt pet và hook Claude Code được giữ nguyên.
+  (Chạy ClaudePet-Setup.exe bình thường cũng cài đè được.)
+
+SMARTSCREEN HỎI LẦN ĐẦU
+  More info → Run anyway
