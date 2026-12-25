@@ -2,6 +2,14 @@
 
 Thú cưng 3D phong cách hoạt hình (Three.js + Tauri) chạy tự do trên màn hình **macOS** và **Windows**: đi trên taskbar/Dock, leo lên cửa sổ, kéo thả ném được, trò chuyện với nhau bằng slang Gen Z và phản ứng theo **Claude Code**.
 
+<p align="center">
+  <a href="https://github.com/mwang3823/claude-pet/releases/latest/download/ClaudePet-Mac.zip"><img alt="Tải cho macOS" src="https://img.shields.io/badge/T%E1%BA%A3i%20cho-macOS-111111?style=for-the-badge&logo=apple&logoColor=white"></a>
+  &nbsp;
+  <a href="https://github.com/mwang3823/claude-pet/releases/latest/download/ClaudePet-Windows.zip"><img alt="Tải cho Windows" src="https://img.shields.io/badge/T%E1%BA%A3i%20cho-Windows-0078D4?style=for-the-badge&logo=windows&logoColor=white"></a>
+</p>
+
+<p align="center"><sub>macOS 10.15+ (Intel &amp; Apple Silicon) · Windows 10/11 · <a href="https://github.com/mwang3823/claude-pet/releases">Tất cả phiên bản</a></sub></p>
+
 ![Gấu Trúc Meme với các biểu cảm](docs/panda-emotes.png)
 
 ## Tính năng
@@ -15,7 +23,7 @@ Thú cưng 3D phong cách hoạt hình (Three.js + Tauri) chạy tự do trên m
 
 ## Cài đặt
 
-Tải thư mục build sẵn (`ClaudePet-Mac` / `ClaudePet-Windows`) hoặc tự build theo mục [Build](#build).
+Bấm nút **Tải cho macOS / Windows** ở đầu trang, giải nén file zip, hoặc tự build theo mục [Build](#build).
 
 ### macOS (Intel & Apple Silicon)
 
@@ -128,7 +136,11 @@ Kết quả: `release/ClaudePet-Windows/` (`Setup.exe`, `portable.exe`, `Update-
 
 1. Tăng `version` trong `package.json`, `src-tauri/Cargo.toml`, `src-tauri/tauri.conf.json`.
 2. Chạy `./build-mac.sh` và `./build-windows-on-mac.sh` (hoặc `build-windows.ps1`).
-3. Gửi 2 thư mục trong `release/`; máy cũ chạy script `Update-*` để cập nhật.
+3. Đăng `release/ClaudePet-Mac.zip` và `release/ClaudePet-Windows.zip` lên GitHub Release mới (giữ nguyên tên file để nút tải luôn trỏ tới bản mới nhất):
+   ```bash
+   gh release create v0.2.0 release/ClaudePet-Mac.zip release/ClaudePet-Windows.zip --title "Claude Pet 0.2.0" --notes "..."
+   ```
+4. Máy cũ tải bản mới và chạy script `Update-*` để cập nhật.
 
 ## Phát triển
 
